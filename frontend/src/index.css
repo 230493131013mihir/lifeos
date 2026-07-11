@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(58, 186, 180, 0.1), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(240, 168, 104, 0.08), transparent 55%),
+    #0d1117;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #242c38;
+  border-radius: 8px;
+}
+
+.card {
+  @apply bg-panel border border-line rounded-xl2 p-5;
+}
+
+.input {
+  @apply bg-panel2 border border-line rounded-lg px-3 py-2 text-sm outline-none focus:border-teal transition-colors w-full;
+}
+
+.btn-primary {
+  @apply bg-amber text-[#1a1206] font-semibold rounded-lg px-4 py-2 text-sm hover:brightness-110 transition;
+}
+
+.btn-ghost {
+  @apply bg-panel2 border border-line text-white rounded-lg px-4 py-2 text-sm hover:border-teal transition;
+}
